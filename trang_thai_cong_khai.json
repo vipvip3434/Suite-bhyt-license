@@ -1,9 +1,9 @@
 {
   "status_version": 1,
   "kid": "6b914be7f7a0db5b",
-  "issued_at": "2026-12-02T07:25:13Z",
-  "seq": 1,
+  "issued_at": "2026-12-02T09:13:44Z",
+  "seq": 2,
   "revoked": [],
   "renewed": {},
-  "signature": "f747PXe1pkSWsS7fzDk/AfOjZzX1qdFgwS3yEneYSsTrcwjJpcQAYJh3FLQT7X7iE/7T0u34Y5LYhWnmkvNpCw=="
+  "signature": "rcHoEa5c5zn76mx4fn+k1ux19CFcvjsvedHJEnGtfKZtMy40JxJLhAijICsKdPgcPOUwlsa5nbfkdBOiB6mLDQ=="
 }
