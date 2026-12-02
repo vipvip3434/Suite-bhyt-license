@@ -1,0 +1,9 @@
+{
+  "status_version": 1,
+  "kid": "6b914be7f7a0db5b",
+  "issued_at": "2026-12-02T07:25:13Z",
+  "seq": 1,
+  "revoked": [],
+  "renewed": {},
+  "signature": "f747PXe1pkSWsS7fzDk/AfOjZzX1qdFgwS3yEneYSsTrcwjJpcQAYJh3FLQT7X7iE/7T0u34Y5LYhWnmkvNpCw=="
+}
